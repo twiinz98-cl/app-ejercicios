@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ColegaFit</string>
+    <string name="title_activity_main">ColegaFit</string>
+    <string name="package_name">com.rickng1.colegafit</string>
+    <string name="custom_url_scheme">com.rickng1.colegafit</string>
+</resources>
